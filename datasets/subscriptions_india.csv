@@ -1,0 +1,9 @@
+user_id,subscription_name,category,monthly_cost_inr,gst_percent,billing_cycle,payment_method,usage_hours_per_month,last_used_date,auto_renewal,plan_type,region
+1,Netflix,OTT,649,18,Monthly,UPI,22,2026-02-15,Yes,Premium,Tier1
+2,Amazon Prime Video,OTT,299,18,Yearly,Debit Card,5,2026-01-10,Yes,Standard,Tier2
+3,Disney+ Hotstar,OTT,499,18,Yearly,UPI,0,2025-12-20,Yes,Premium,Tier1
+4,JioFiber,Utility,999,18,Monthly,Net Banking,120,2026-02-17,Yes,Unlimited,Tier2
+5,Canva,SaaS,499,18,Monthly,Credit Card,3,2026-01-05,Yes,Pro,Tier1
+6,BYJU'S,Education,2000,18,Quarterly,UPI,10,2026-01-25,No,Premium,Tier2
+7,Microsoft 365,SaaS,489,18,Yearly,Debit Card,15,2026-02-10,Yes,Family,Tier1
+8,ZEE5,OTT,199,18,Monthly,UPI,1,2025-11-01,Yes,Basic,Tier3
